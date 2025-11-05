@@ -1,0 +1,21 @@
+Create this as a repository with FULL instructions for deploying 
+ * geome-db
+ * bcid
+ * postgres
+ * geome-ui
+ * biocode-lims
+ * elasticsearch index (including geome dependencies)
+
+Basically complete instructions for deploying the entire system!
+
+Progress:
+ [X] install nginx
+ [X] install jetty
+ [X] update DNS with pointers to development server
+ [X] deploy geome-db
+ [ ] install postgres and dependencies
+ [ ] deploy bcid
+ [ ] update geome-ui on git side, clean up deps
+ [ ] connect new geome-ui to netlify on geome-develop.org 
+ [ ] fix elasticsearch port 80 security
+ [ ] write instructions for NPM/elasticsearch (in this repository??)

@@ -1,0 +1,8 @@
+# Don’t version runtime/generated stuff
+work/
+logs/
+*.log
+*.tmp
+# Don’t store WARs in git (use artifacts/releases instead)
+*.war
+
